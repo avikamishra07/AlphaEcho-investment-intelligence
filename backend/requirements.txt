@@ -1,0 +1,15 @@
+# AlphaEcho – Backend Requirements
+# Python 3.13+ compatible. No heavy build dependencies.
+
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+pydantic>=2.0.0
+
+# Optional – yfinance for live data; falls back to mock if unavailable
+yfinance>=0.2.38
+
+# Streamlit frontend (listed here for single-install convenience)
+streamlit>=1.35.0
+
+# Optional lightweight charting
+plotly>=5.20.0

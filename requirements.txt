@@ -1,0 +1,16 @@
+# AlphaEcho – Requirements
+# Python 3.13+ compatible. No compilation required.
+
+# ── Core API ──────────────────────────────────────────────────────────────────
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+pydantic>=2.0.0
+
+# ── Frontend ──────────────────────────────────────────────────────────────────
+streamlit>=1.35.0
+
+# ── Charts (optional but recommended) ────────────────────────────────────────
+plotly>=5.20.0
+
+# ── Live data (optional – falls back to mock if unavailable) ─────────────────
+yfinance>=0.2.38
